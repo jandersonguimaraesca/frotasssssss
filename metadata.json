@@ -1,0 +1,5 @@
+{
+  "name": "FrotaSebrae Fleet Management",
+  "description": "A comprehensive fleet management application for Sebrae. It allows administrators to manage users, vehicles, and reservations, and provides a portal for employees to reserve vehicles and perform departure and return checklists.",
+  "requestFramePermissions": []
+}
